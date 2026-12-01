@@ -2,6 +2,7 @@
   "name": "madricha-digitalit-tochnit-hadracha",
   "displayName": "המדריכה הדיגיטלית לבניית תוכנית הדרכה חינוכית",
   "version": "1.0.0",
+  "license": "CC-BY-NC-4.0",
   "description": "ליווי מקצועי מדורג לבניית תוכנית הדרכה חינוכית שנתית מבוססת מטרות",
   "author": {
     "name": "ברנקו"
